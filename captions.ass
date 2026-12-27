@@ -1,0 +1,143 @@
+[Script Info]
+Title: Kosmosun Sirri - Ulduzlarin Dogulusu
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Sub,Noto Sans,72,&H00FCFAF8&,&H00F8BD38&,&H0003050C&,&H8C000000&,-1,0,0,0,100,100,1.5,0,1,6,4,2,88,136,565,1
+Style: SubBig,Noto Sans,86,&H0024BFFB&,&H00FCFAF8&,&H0004050C&,&H90000000&,-1,0,0,0,100,100,2.0,0,1,7,5,2,88,136,565,1
+Style: Chapter,Noto Sans,32,&H00F8BD38&,&H00FCFAF8&,&H0003050C&,&H70000000&,-1,0,0,0,100,100,5.0,0,1,3,2,8,90,140,210,1
+Style: BrandTitle,Noto Sans,88,&H0024BFFB&,&H00FCFAF8&,&H0004050C&,&H96000000&,-1,0,0,0,100,100,4.5,0,1,7,5,5,80,80,0,1
+Style: BrandSub,Noto Sans,42,&H00D8E2EC&,&H00FCFAF8&,&H0004050C&,&H90000000&,-1,0,0,0,100,100,2.0,0,1,4,3,5,100,100,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.30,0:00:08.23,Chapter,,0,0,0,,{\fad(350,350)\c&H00F8BD38&}ULDUZLARIN DOĞULUŞU
+Dialogue: 1,0:00:08.35,0:00:17.37,Chapter,,0,0,0,,{\fad(350,350)\c&H00F8BD38&}ULDUZLARIN BEŞİYİ
+Dialogue: 1,0:00:17.49,0:00:27.22,Chapter,,0,0,0,,{\fad(350,350)\c&H0024BFFB&}CAZİBƏ VƏ PROTOULDUZ
+Dialogue: 1,0:00:27.34,0:00:37.50,Chapter,,0,0,0,,{\fad(350,350)\c&H0024BFFB&}NÜVƏ BİRLƏŞMƏSİ
+Dialogue: 1,0:00:37.62,0:00:47.01,Chapter,,0,0,0,,{\fad(350,350)\c&H00F8BD38&}MÖHTƏŞƏM FİNAL
+Dialogue: 1,0:00:47.13,0:00:53.34,Chapter,,0,0,0,,{\fad(350,350)\c&H00F8BD38&}KAİNATIN MÖCÜZƏSİ
+Dialogue: 2,0:00:00.30,0:00:00.51,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}HEÇ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}DÜŞÜNMÜSƏNMİ {\c&H00FCFAF8&}GECƏ
+Dialogue: 2,0:00:00.51,0:00:02.26,Sub,,0,0,0,,{\c&H00FCFAF8&}HEÇ {\c&H00F8BD38&\fscx108\fscy108}DÜŞÜNMÜSƏNMİ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}GECƏ
+Dialogue: 2,0:00:02.26,0:00:02.47,Sub,,0,0,0,,{\c&H00FCFAF8&}HEÇ {\c&H00FCFAF8&}DÜŞÜNMÜSƏNMİ {\c&H00F8BD38&\fscx108\fscy108}GECƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:02.47,0:00:02.91,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}SƏMADA{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}PARLAYAN {\c&H00FCFAF8&}ULDUZLAR
+Dialogue: 2,0:00:02.91,0:00:03.35,Sub,,0,0,0,,{\c&H00FCFAF8&}SƏMADA {\c&H00F8BD38&\fscx108\fscy108}PARLAYAN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ULDUZLAR
+Dialogue: 2,0:00:03.35,0:00:03.86,Sub,,0,0,0,,{\c&H00FCFAF8&}SƏMADA {\c&H00FCFAF8&}PARLAYAN {\c&H00F8BD38&\fscx108\fscy108}ULDUZLAR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:03.86,0:00:04.11,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}NECƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}YARANIR
+Dialogue: 2,0:00:04.11,0:00:04.80,Sub,,0,0,0,,{\c&H00FCFAF8&}NECƏ {\c&H00F8BD38&\fscx108\fscy108}YARANIR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:04.88,0:00:05.27,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}ONLARIN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}DOĞULDUĞU {\c&H00FCFAF8&}YERLƏR
+Dialogue: 2,0:00:05.27,0:00:05.74,Sub,,0,0,0,,{\c&H00FCFAF8&}ONLARIN {\c&H00F8BD38&\fscx108\fscy108}DOĞULDUĞU{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}YERLƏR
+Dialogue: 2,0:00:05.74,0:00:06.12,Sub,,0,0,0,,{\c&H00FCFAF8&}ONLARIN {\c&H00FCFAF8&}DOĞULDUĞU {\c&H00F8BD38&\fscx108\fscy108}YERLƏR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:06.12,0:00:06.63,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}KAİNATIN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ƏN {\c&H00FCFAF8&}MÖHTƏŞƏM
+Dialogue: 2,0:00:06.63,0:00:06.78,Sub,,0,0,0,,{\c&H00FCFAF8&}KAİNATIN {\c&H00F8BD38&\fscx108\fscy108}ƏN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}MÖHTƏŞƏM
+Dialogue: 2,0:00:06.78,0:00:07.22,Sub,,0,0,0,,{\c&H00FCFAF8&}KAİNATIN {\c&H00FCFAF8&}ƏN {\c&H00F8BD38&\fscx108\fscy108}MÖHTƏŞƏM{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:07.22,0:00:08.10,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}MƏKANLARIDIR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:08.35,0:00:08.88,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}KOSMOSDA{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}NƏHƏNG {\c&H00FCFAF8&}QAZ
+Dialogue: 2,0:00:08.88,0:00:09.24,Sub,,0,0,0,,{\c&H00FCFAF8&}KOSMOSDA {\c&H00F8BD38&\fscx108\fscy108}NƏHƏNG{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}QAZ
+Dialogue: 2,0:00:09.24,0:00:09.47,Sub,,0,0,0,,{\c&H00FCFAF8&}KOSMOSDA {\c&H00FCFAF8&}NƏHƏNG {\c&H00F8BD38&\fscx108\fscy108}QAZ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:09.47,0:00:09.60,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}VƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}TOZ {\c&H00FCFAF8&}BULUDLARI
+Dialogue: 2,0:00:09.60,0:00:09.83,Sub,,0,0,0,,{\c&H00FCFAF8&}VƏ {\c&H00F8BD38&\fscx108\fscy108}TOZ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BULUDLARI
+Dialogue: 2,0:00:09.83,0:00:10.25,Sub,,0,0,0,,{\c&H00FCFAF8&}VƏ {\c&H00FCFAF8&}TOZ {\c&H00F8BD38&\fscx108\fscy108}BULUDLARI{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:10.25,0:00:11.70,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}MÖVCUDDUR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BU {\c&H00FCFAF8&}BULUDLARA
+Dialogue: 2,0:00:11.70,0:00:11.81,Sub,,0,0,0,,{\c&H00FCFAF8&}MÖVCUDDUR {\c&H00F8BD38&\fscx108\fscy108}BU{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BULUDLARA
+Dialogue: 2,0:00:11.81,0:00:12.30,Sub,,0,0,0,,{\c&H00FCFAF8&}MÖVCUDDUR {\c&H00FCFAF8&}BU {\c&H00F8BD38&\fscx108\fscy108}BULUDLARA{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:12.30,0:00:12.96,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}DUMANLIQLAR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}DEYİLİR
+Dialogue: 2,0:00:12.96,0:00:13.59,Sub,,0,0,0,,{\c&H00FCFAF8&}DUMANLIQLAR {\c&H00F8BD38&\fscx108\fscy108}DEYİLİR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:13.67,0:00:14.05,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}ONLARIN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}DAXİLİNDƏ {\c&H00FCFAF8&}YENİ
+Dialogue: 2,0:00:14.05,0:00:14.58,Sub,,0,0,0,,{\c&H00FCFAF8&}ONLARIN {\c&H00F8BD38&\fscx108\fscy108}DAXİLİNDƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}YENİ
+Dialogue: 2,0:00:14.58,0:00:14.80,Sub,,0,0,0,,{\c&H00FCFAF8&}ONLARIN {\c&H00FCFAF8&}DAXİLİNDƏ {\c&H00F8BD38&\fscx108\fscy108}YENİ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:14.80,0:00:15.32,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}ULDUZLARIN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}YARANMASI {\c&H00FCFAF8&}ÜÇÜN
+Dialogue: 2,0:00:15.32,0:00:15.83,Sub,,0,0,0,,{\c&H00FCFAF8&}ULDUZLARIN {\c&H00F8BD38&\fscx108\fscy108}YARANMASI{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ÜÇÜN
+Dialogue: 2,0:00:15.83,0:00:16.03,Sub,,0,0,0,,{\c&H00FCFAF8&}ULDUZLARIN {\c&H00FCFAF8&}YARANMASI {\c&H00F8BD38&\fscx108\fscy108}ÜÇÜN{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:16.03,0:00:16.42,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}ŞƏRAİT{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}FORMALAŞIR
+Dialogue: 2,0:00:16.42,0:00:17.24,Sub,,0,0,0,,{\c&H00FCFAF8&}ŞƏRAİT {\c&H00F8BD38&\fscx108\fscy108}FORMALAŞIR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:17.49,0:00:17.85,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}CAZİBƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}QÜVVƏSİNİN {\c&H00FCFAF8&}TƏSİRİ
+Dialogue: 2,0:00:17.85,0:00:18.36,Sub,,0,0,0,,{\c&H00FCFAF8&}CAZİBƏ {\c&H00F8BD38&\fscx108\fscy108}QÜVVƏSİNİN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}TƏSİRİ
+Dialogue: 2,0:00:18.36,0:00:18.72,Sub,,0,0,0,,{\c&H00FCFAF8&}CAZİBƏ {\c&H00FCFAF8&}QÜVVƏSİNİN {\c&H00F8BD38&\fscx108\fscy108}TƏSİRİ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:18.72,0:00:18.93,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}İLƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}QAZ {\c&H00FCFAF8&}VƏ
+Dialogue: 2,0:00:18.93,0:00:19.16,Sub,,0,0,0,,{\c&H00FCFAF8&}İLƏ {\c&H00F8BD38&\fscx108\fscy108}QAZ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}VƏ
+Dialogue: 2,0:00:19.16,0:00:19.28,Sub,,0,0,0,,{\c&H00FCFAF8&}İLƏ {\c&H00FCFAF8&}QAZ {\c&H00F8BD38&\fscx108\fscy108}VƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:19.28,0:00:19.49,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}TOZ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}TƏDRİCƏN {\c&H00FCFAF8&}BİR-BİRİNƏ
+Dialogue: 2,0:00:19.49,0:00:19.96,Sub,,0,0,0,,{\c&H00FCFAF8&}TOZ {\c&H00F8BD38&\fscx108\fscy108}TƏDRİCƏN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BİR-BİRİNƏ
+Dialogue: 2,0:00:19.96,0:00:20.34,Sub,,0,0,0,,{\c&H00FCFAF8&}TOZ {\c&H00FCFAF8&}TƏDRİCƏN {\c&H00F8BD38&\fscx108\fscy108}BİR-BİRİNƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:20.34,0:00:21.15,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}YAXINLAŞIR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:21.21,0:00:21.51,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}MADDƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}SIXLAŞDIQCA {\c&H00FCFAF8&}MƏRKƏZDƏ
+Dialogue: 2,0:00:21.51,0:00:22.17,Sub,,0,0,0,,{\c&H00FCFAF8&}MADDƏ {\c&H0024BFFB&\fscx108\fscy108}SIXLAŞDIQCA{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}MƏRKƏZDƏ
+Dialogue: 2,0:00:22.17,0:00:22.67,Sub,,0,0,0,,{\c&H00FCFAF8&}MADDƏ {\c&H00FCFAF8&}SIXLAŞDIQCA {\c&H0024BFFB&\fscx108\fscy108}MƏRKƏZDƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:22.67,0:00:23.28,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}TEMPERATUR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}VƏ {\c&H00FCFAF8&}TƏZYİQ
+Dialogue: 2,0:00:23.28,0:00:23.41,Sub,,0,0,0,,{\c&H00FCFAF8&}TEMPERATUR {\c&H0024BFFB&\fscx108\fscy108}VƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}TƏZYİQ
+Dialogue: 2,0:00:23.41,0:00:23.77,Sub,,0,0,0,,{\c&H00FCFAF8&}TEMPERATUR {\c&H00FCFAF8&}VƏ {\c&H0024BFFB&\fscx108\fscy108}TƏZYİQ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:23.77,0:00:25.15,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}YÜKSƏLİR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BELƏLİKLƏ {\c&H00FCFAF8&}PROTOULDUZ
+Dialogue: 2,0:00:25.15,0:00:25.75,Sub,,0,0,0,,{\c&H00FCFAF8&}YÜKSƏLİR {\c&H0024BFFB&\fscx108\fscy108}BELƏLİKLƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}PROTOULDUZ
+Dialogue: 2,0:00:25.75,0:00:26.37,Sub,,0,0,0,,{\c&H00FCFAF8&}YÜKSƏLİR {\c&H00FCFAF8&}BELƏLİKLƏ {\c&H0024BFFB&\fscx108\fscy108}PROTOULDUZ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:26.37,0:00:27.02,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}YARANIR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:27.34,0:00:27.82,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}MƏRKƏZDƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}TEMPERATUR {\c&H00FCFAF8&}KİFAYƏT
+Dialogue: 2,0:00:27.82,0:00:28.38,Sub,,0,0,0,,{\c&H00FCFAF8&}MƏRKƏZDƏ {\c&H0024BFFB&\fscx108\fscy108}TEMPERATUR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}KİFAYƏT
+Dialogue: 2,0:00:28.38,0:00:28.79,Sub,,0,0,0,,{\c&H00FCFAF8&}MƏRKƏZDƏ {\c&H00FCFAF8&}TEMPERATUR {\c&H0024BFFB&\fscx108\fscy108}KİFAYƏT{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:28.79,0:00:29.05,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}QƏDƏR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}YÜKSƏLDİKDƏ {\c&H00FCFAF8&}NÜVƏ
+Dialogue: 2,0:00:29.05,0:00:29.66,Sub,,0,0,0,,{\c&H00FCFAF8&}QƏDƏR {\c&H0024BFFB&\fscx108\fscy108}YÜKSƏLDİKDƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}NÜVƏ
+Dialogue: 2,0:00:29.66,0:00:29.87,Sub,,0,0,0,,{\c&H00FCFAF8&}QƏDƏR {\c&H00FCFAF8&}YÜKSƏLDİKDƏ {\c&H0024BFFB&\fscx108\fscy108}NÜVƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:29.87,0:00:30.40,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}BİRLƏŞMƏSİ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BAŞLAYIR {\c&H00FCFAF8&}HİDROGEN
+Dialogue: 2,0:00:30.40,0:00:31.73,Sub,,0,0,0,,{\c&H00FCFAF8&}BİRLƏŞMƏSİ {\c&H0024BFFB&\fscx108\fscy108}BAŞLAYIR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}HİDROGEN
+Dialogue: 2,0:00:31.73,0:00:32.22,Sub,,0,0,0,,{\c&H00FCFAF8&}BİRLƏŞMƏSİ {\c&H00FCFAF8&}BAŞLAYIR {\c&H0024BFFB&\fscx108\fscy108}HİDROGEN{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:32.22,0:00:32.52,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}HELİUM{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}NÜVƏLƏRİNƏ {\c&H00FCFAF8&}ÇEVRİLİR
+Dialogue: 2,0:00:32.52,0:00:33.02,Sub,,0,0,0,,{\c&H00FCFAF8&}HELİUM {\c&H0024BFFB&\fscx108\fscy108}NÜVƏLƏRİNƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ÇEVRİLİR
+Dialogue: 2,0:00:33.02,0:00:33.55,Sub,,0,0,0,,{\c&H00FCFAF8&}HELİUM {\c&H00FCFAF8&}NÜVƏLƏRİNƏ {\c&H0024BFFB&\fscx108\fscy108}ÇEVRİLİR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:33.55,0:00:33.69,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}VƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BÖYÜK {\c&H00FCFAF8&}MİQDARDA
+Dialogue: 2,0:00:33.69,0:00:33.94,Sub,,0,0,0,,{\c&H00FCFAF8&}VƏ {\c&H0024BFFB&\fscx108\fscy108}BÖYÜK{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}MİQDARDA
+Dialogue: 2,0:00:33.94,0:00:34.44,Sub,,0,0,0,,{\c&H00FCFAF8&}VƏ {\c&H00FCFAF8&}BÖYÜK {\c&H0024BFFB&\fscx108\fscy108}MİQDARDA{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:34.44,0:00:34.82,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}ENERJİ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}AYRILIR
+Dialogue: 2,0:00:34.82,0:00:35.45,Sub,,0,0,0,,{\c&H00FCFAF8&}ENERJİ {\c&H0024BFFB&\fscx108\fscy108}AYRILIR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:35.50,0:00:35.74,SubBig,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}YENİ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ULDUZ
+Dialogue: 2,0:00:35.74,0:00:36.09,SubBig,,0,0,0,,{\c&H00FCFAF8&}YENİ {\c&H0024BFFB&\fscx108\fscy108}ULDUZ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:36.09,0:00:36.46,SubBig,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H0024BFFB&\fscx108\fscy108}ARTIQ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}PARLAYIR
+Dialogue: 2,0:00:36.46,0:00:37.17,SubBig,,0,0,0,,{\c&H00FCFAF8&}ARTIQ {\c&H0024BFFB&\fscx108\fscy108}PARLAYIR{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:37.62,0:00:37.74,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}BİR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ZAMANLAR {\c&H00FCFAF8&}QARANLIQ
+Dialogue: 2,0:00:37.74,0:00:38.26,Sub,,0,0,0,,{\c&H00FCFAF8&}BİR {\c&H00F8BD38&\fscx108\fscy108}ZAMANLAR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}QARANLIQ
+Dialogue: 2,0:00:38.26,0:00:38.70,Sub,,0,0,0,,{\c&H00FCFAF8&}BİR {\c&H00FCFAF8&}ZAMANLAR {\c&H00F8BD38&\fscx108\fscy108}QARANLIQ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:38.70,0:00:39.08,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}KOSMİK{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BULUDUN {\c&H00FCFAF8&}İÇİNDƏ
+Dialogue: 2,0:00:39.08,0:00:39.39,Sub,,0,0,0,,{\c&H00FCFAF8&}KOSMİK {\c&H00F8BD38&\fscx108\fscy108}BULUDUN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}İÇİNDƏ
+Dialogue: 2,0:00:39.39,0:00:39.69,Sub,,0,0,0,,{\c&H00FCFAF8&}KOSMİK {\c&H00FCFAF8&}BULUDUN {\c&H00F8BD38&\fscx108\fscy108}İÇİNDƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:39.69,0:00:39.97,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}OLAN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}QAZ {\c&H00FCFAF8&}VƏ
+Dialogue: 2,0:00:39.97,0:00:40.19,Sub,,0,0,0,,{\c&H00FCFAF8&}OLAN {\c&H00F8BD38&\fscx108\fscy108}QAZ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}VƏ
+Dialogue: 2,0:00:40.19,0:00:40.31,Sub,,0,0,0,,{\c&H00FCFAF8&}OLAN {\c&H00FCFAF8&}QAZ {\c&H00F8BD38&\fscx108\fscy108}VƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:40.31,0:00:40.55,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}TOZ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}İNDİ {\c&H00FCFAF8&}PARLAQ
+Dialogue: 2,0:00:40.55,0:00:40.78,Sub,,0,0,0,,{\c&H00FCFAF8&}TOZ {\c&H00F8BD38&\fscx108\fscy108}İNDİ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}PARLAQ
+Dialogue: 2,0:00:40.78,0:00:41.15,Sub,,0,0,0,,{\c&H00FCFAF8&}TOZ {\c&H00FCFAF8&}İNDİ {\c&H00F8BD38&\fscx108\fscy108}PARLAQ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:41.15,0:00:41.30,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}BİR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ULDUZA {\c&H00FCFAF8&}ÇEVRİLİB
+Dialogue: 2,0:00:41.30,0:00:41.64,Sub,,0,0,0,,{\c&H00FCFAF8&}BİR {\c&H00F8BD38&\fscx108\fscy108}ULDUZA{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ÇEVRİLİB
+Dialogue: 2,0:00:41.64,0:00:42.30,Sub,,0,0,0,,{\c&H00FCFAF8&}BİR {\c&H00FCFAF8&}ULDUZA {\c&H00F8BD38&\fscx108\fscy108}ÇEVRİLİB{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:42.50,0:00:42.78,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}BƏLKƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}DƏ {\c&H00FCFAF8&}BU
+Dialogue: 2,0:00:42.78,0:00:42.92,Sub,,0,0,0,,{\c&H00FCFAF8&}BƏLKƏ {\c&H00F8BD38&\fscx108\fscy108}DƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BU
+Dialogue: 2,0:00:42.92,0:00:43.03,Sub,,0,0,0,,{\c&H00FCFAF8&}BƏLKƏ {\c&H00FCFAF8&}DƏ {\c&H00F8BD38&\fscx108\fscy108}BU{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:43.03,0:00:43.28,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}GECƏ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}SƏMADA {\c&H00FCFAF8&}GÖRDÜYÜN
+Dialogue: 2,0:00:43.28,0:00:43.68,Sub,,0,0,0,,{\c&H00FCFAF8&}GECƏ {\c&H00F8BD38&\fscx108\fscy108}SƏMADA{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}GÖRDÜYÜN
+Dialogue: 2,0:00:43.68,0:00:44.08,Sub,,0,0,0,,{\c&H00FCFAF8&}GECƏ {\c&H00FCFAF8&}SƏMADA {\c&H00F8BD38&\fscx108\fscy108}GÖRDÜYÜN{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:44.08,0:00:44.71,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}ULDUZLARDAN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BİRİ {\c&H00FCFAF8&}MİLYARDLARLA
+Dialogue: 2,0:00:44.71,0:00:44.90,Sub,,0,0,0,,{\c&H00FCFAF8&}ULDUZLARDAN {\c&H00F8BD38&\fscx108\fscy108}BİRİ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}MİLYARDLARLA
+Dialogue: 2,0:00:44.90,0:00:45.57,Sub,,0,0,0,,{\c&H00FCFAF8&}ULDUZLARDAN {\c&H00FCFAF8&}BİRİ {\c&H00F8BD38&\fscx108\fscy108}MİLYARDLARLA{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:45.57,0:00:45.70,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}İL{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ƏVVƏL {\c&H00FCFAF8&}BELƏ
+Dialogue: 2,0:00:45.70,0:00:46.03,Sub,,0,0,0,,{\c&H00FCFAF8&}İL {\c&H00F8BD38&\fscx108\fscy108}ƏVVƏL{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BELƏ
+Dialogue: 2,0:00:46.03,0:00:46.25,Sub,,0,0,0,,{\c&H00FCFAF8&}İL {\c&H00FCFAF8&}ƏVVƏL {\c&H00F8BD38&\fscx108\fscy108}BELƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:46.25,0:00:46.81,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}DOĞULUB{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:47.13,0:00:47.52,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}KAİNAT{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}QARANLIQDA {\c&H00FCFAF8&}BELƏ
+Dialogue: 2,0:00:47.52,0:00:48.12,Sub,,0,0,0,,{\c&H00FCFAF8&}KAİNAT {\c&H00F8BD38&\fscx108\fscy108}QARANLIQDA{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}BELƏ
+Dialogue: 2,0:00:48.12,0:00:48.33,Sub,,0,0,0,,{\c&H00FCFAF8&}KAİNAT {\c&H00FCFAF8&}QARANLIQDA {\c&H00F8BD38&\fscx108\fscy108}BELƏ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:48.33,0:00:48.87,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}MÖCÜZƏLƏR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}YARADIR {\c&H00FCFAF8&}ÇÜNKİ
+Dialogue: 2,0:00:48.87,0:00:50.21,Sub,,0,0,0,,{\c&H00FCFAF8&}MÖCÜZƏLƏR {\c&H00F8BD38&\fscx108\fscy108}YARADIR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ÇÜNKİ
+Dialogue: 2,0:00:50.21,0:00:50.52,Sub,,0,0,0,,{\c&H00FCFAF8&}MÖCÜZƏLƏR {\c&H00FCFAF8&}YARADIR {\c&H00F8BD38&\fscx108\fscy108}ÇÜNKİ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:50.52,0:00:50.73,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}HƏR{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}PARLAYAN {\c&H00FCFAF8&}ULDUZUN
+Dialogue: 2,0:00:50.73,0:00:51.20,Sub,,0,0,0,,{\c&H00FCFAF8&}HƏR {\c&H00F8BD38&\fscx108\fscy108}PARLAYAN{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}ULDUZUN
+Dialogue: 2,0:00:51.20,0:00:51.64,Sub,,0,0,0,,{\c&H00FCFAF8&}HƏR {\c&H00FCFAF8&}PARLAYAN {\c&H00F8BD38&\fscx108\fscy108}ULDUZUN{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:51.64,0:00:51.84,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}ÖZ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}DOĞULUŞ {\c&H00FCFAF8&}HEKAYƏSİ
+Dialogue: 2,0:00:51.84,0:00:52.23,Sub,,0,0,0,,{\c&H00FCFAF8&}ÖZ {\c&H00F8BD38&\fscx108\fscy108}DOĞULUŞ{\c&H00FCFAF8&\fscx100\fscy100} {\c&H00FCFAF8&}HEKAYƏSİ
+Dialogue: 2,0:00:52.23,0:00:52.71,Sub,,0,0,0,,{\c&H00FCFAF8&}ÖZ {\c&H00FCFAF8&}DOĞULUŞ {\c&H00F8BD38&\fscx108\fscy108}HEKAYƏSİ{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 2,0:00:52.71,0:00:53.11,Sub,,0,0,0,,{\t(0,95,\fscx100\fscy100)\fscx93\fscy93}{\c&H00F8BD38&\fscx108\fscy108}VAR.{\c&H00FCFAF8&\fscx100\fscy100}
+Dialogue: 3,0:00:53.31,0:00:58.25,BrandTitle,,0,0,0,,{\pos(540,940)\fad(550,650)\t(0,650,\fscx100\fscy100)\fscx90\fscy90}KOSMOSUN SİRRİ
+Dialogue: 3,0:00:54.61,0:00:58.25,BrandSub,,0,0,0,,{\pos(540,1045)\fad(550,650)\c&H00F8BD38&}Kainatın bilinməyən tərəfinə səyahət
+Dialogue: 3,0:00:53.81,0:00:58.25,BrandSub,,0,0,0,,{\pos(540,998)\fad(500,650)\c&H0024BFFB&\fsp0}────────────
